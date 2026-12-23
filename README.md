@@ -1,12 +1,12 @@
 # MIPS Assembly
 
-MIPS32 assembly programs written during my Computer Engineering degree at ULPGC (University of Las Palmas de Gran Canaria). They run in the SPIM simulator, and a script checks every program there.
+MIPS32 programs I wrote for my Computer Engineering degree at ULPGC (University of Las Palmas de Gran Canaria). They run in the SPIM simulator.
 
-They show register management, memory access, the stack frame convention and subroutine calls. Several programs avoid the division instructions on purpose: the remainder is computed by repeated subtraction.
+Some of them get the remainder by subtracting repeatedly instead of using the division instructions.
 
 ## Programs
 
-Many programs come in two versions: a **simple** one with hard-coded data, and an **interactive** one that reads from the keyboard and uses reusable subroutines.
+Several have two versions: one with fixed data and one that reads from the keyboard.
 
 | Topic | Files |
 |---|---|
@@ -67,7 +67,7 @@ GitHub Actions runs the same script on every pull request.
 
 ## Known issues
 
-These are bugs in my programs, found by the tests:
+Bugs I haven't fixed yet:
 
 - `gcd_subroutine_keyboard.s` and `lcm_subroutine_keyboard.s` always print 4. The subroutine returns the right result in `$v0`, but printing the message overwrites that register before the number is shown.
 - `filter_positive_even_subroutine_keyboard.s` gives a sum of 0. The arrays come after text in memory and are not aligned to 4 bytes, so every access to them fails.
