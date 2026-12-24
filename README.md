@@ -6,14 +6,14 @@ Some of them get the remainder by subtracting repeatedly instead of using the di
 
 ## Programs
 
-Several have two versions: one with fixed data and one that reads from the keyboard.
+Several have two versions: one with fixed data and one that reads from the keyboard. The three marked as "known bug" give a wrong result, explained [below](#known-issues).
 
 | Topic | Files |
 |---|---|
-| Greatest common divisor (Euclid) | `gcd_simple.s`, `gcd_subroutine_keyboard.s` |
-| Least common multiple | `lcm_simple.s`, `lcm_subroutine_keyboard.s` |
+| Greatest common divisor (Euclid) | `gcd_simple.s`, `gcd_subroutine_keyboard.s` (known bug) |
+| Least common multiple | `lcm_simple.s`, `lcm_subroutine_keyboard.s` (known bug) |
 | Packed BCD addition (8 digits, with carry correction and overflow detection) | `bcd_adder.s`, `bcd_adder_interactive.s` |
-| Filter the positive even numbers of an array and sum them | `filter_positive_even_simple.s`, `filter_positive_even_subroutine_keyboard.s` |
+| Filter the positive even numbers of an array and sum them | `filter_positive_even_simple.s`, `filter_positive_even_subroutine_keyboard.s` (known bug) |
 | Word-capitalizing string cipher with letter substitution | `string_cipher.s`, `string_cipher_interactive.s` |
 | Selection sort of a matrix using nested subroutines and stack frames | `matrix_selection_sort.s` |
 | Conditional sum of a vector read from the keyboard | `vector_conditional_sum.s` |
