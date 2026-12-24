@@ -35,7 +35,7 @@ for_b2:
         # max = j
         sw   $s0, 0($s2)
 
-        # llamar a bucle3(matriz, j, i, nºcol)
+        # call bucle3(matrix, j, i, number of columns)
         move $a0, $s3
         move $a1, $s1
         move $a2, $s4
@@ -88,7 +88,7 @@ fin_b2:
         .globl bucle3
 bucle3:
         # $a0 = matriz
-        # $a1 = nºcol
+        # $a1 = number of columns
         # $a2 = i
         # $a3 = j
         # max

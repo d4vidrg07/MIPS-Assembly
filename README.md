@@ -43,7 +43,7 @@ With `99999999` and `1` it answers `A + B = 0 (overflow: result does not fit in 
 
 `vector_conditional_sum.s` reads 10 numbers and adds the multiples of 3 and the fives. With the numbers from 1 to 10:
 
-    Suma: 23
+    Sum: 23
 
 `matrix_selection_sort.s` sorts a row of a matrix from the largest to the smallest number:
 

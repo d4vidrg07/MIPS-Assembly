@@ -1,7 +1,7 @@
 	.data 
-cadena1: .asciiz "\nIntroducir dato A = "   
-cadena2: .asciiz "\nIntroducir dato B = "   
-cadena3: .asciiz "\nEl valor de A+B es = "   
+cadena1: .asciiz "\nEnter value A = "   
+cadena2: .asciiz "\nEnter value B = "   
+cadena3: .asciiz "\nThe value of A+B is = "   
 
     .data 0x10010103
 # define three words from here: A, B and Sum. Be careful with the start of the segment.

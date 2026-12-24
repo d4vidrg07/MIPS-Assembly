@@ -2,9 +2,9 @@
 vector: .space 10
 .align 2
 result: .space 4
-str1: .asciiz "\nIntroducir elemento("
-str2: .asciiz ") del vector[]: "
-str3: .asciiz "\nSuma: "
+str1: .asciiz "\nEnter element("
+str2: .asciiz ") of vector[]: "
+str3: .asciiz "\nSum: "
 
 .text
 .globl main
@@ -44,8 +44,8 @@ bucle:
 			bgt $t6, 127, bucle
 
 
-			sb $t6, 0($t2)      	# Guardo
-			addi $t2, $t2, 1    	# Avanzo puntero
+			sb $t6, 0($t2)      	# store it
+			addi $t2, $t2, 1    	# move the pointer forward
 
 			beq $t6, $t3, validez		#compare to check whether it equals 5
 
@@ -54,7 +54,7 @@ bucle:
 			mfhi $t5				#move the remainder somewhere
 			beqz $t5, validez		#compare the remainder with 0 to continue
 
-			j contar		#ir a incrementar
+			j contar		#go to the increment
 
 validez:						
 
@@ -67,7 +67,7 @@ contar:
 fin:		
 			sw $s0, result		#store the result in memory
 
-			li $v0, 4			#texto suma
+			li $v0, 4			#text of the sum
 			la $a0, str3
 			syscall
 

@@ -22,10 +22,10 @@ PRINTING = [
     ("bcd_adder_interactive.s", "99999999\n1\n", "A + B = 0 (overflow: result does not fit in 8 digits)"),
     ("string_cipher.s", "", "Encrypted string : Hola Mundo *sto *s Una Pru*ba\nSubstitutions    : 3"),
     ("string_cipher_interactive.s", "hello world\nl\n#\n", "Encrypted string : He##o Wor#d\nSubstitutions    : 3"),
-    ("sum_memory.s", "7\n-10\n", "El valor de A+B es = -3"),
-    ("vector_conditional_sum.s", "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n", "Suma: 23"),
+    ("sum_memory.s", "7\n-10\n", "The value of A+B is = -3"),
+    ("vector_conditional_sum.s", "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n", "Sum: 23"),
     # 200 does not fit in one byte, so the program asks for that element again
-    ("vector_conditional_sum.s", "200\n5\n1\n1\n1\n1\n1\n1\n1\n1\n1\n", "Suma: 5"),
+    ("vector_conditional_sum.s", "200\n5\n1\n1\n1\n1\n1\n1\n1\n1\n1\n", "Sum: 5"),
 ]
 
 # (program, register with the result, expected value)
